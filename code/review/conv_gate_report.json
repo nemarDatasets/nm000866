@@ -1,0 +1,47 @@
+{
+ "id": "osf_s9eyv",
+ "cid": "osf:s9eyv",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 272,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 189,
+   "warning:JSON_KEY_RECOMMENDED": 82,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 9,
+  "ok": 9,
+  "data_exact": 9,
+  "n_times_ok": 9,
+  "time_equal": 9,
+  "mne_ok": 9
+ },
+ "events": {
+  "expected": 183,
+  "tsv": 183,
+  "src_stim_rows": 183,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 61,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 61,
+ "bytes": 21034013,
+ "subjects": 9,
+ "hours": 1.821,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

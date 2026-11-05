@@ -1,0 +1,10 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-01/nirs/sub-01_task-auditorydiscomfort_nirs.snirf	01	36	8c24d9883a6c	n/a	0.0997539	0.0	0.0	0.0	-3.13485	n/a	-0.03	-0.18
+sub-02/nirs/sub-02_task-auditorydiscomfort_nirs.snirf	02	36	8c24d9883a6c	n/a	0.139957	0.0	0.0	0.0	-3.12457	n/a	0.67	-0.11
+sub-03/nirs/sub-03_task-auditorydiscomfort_nirs.snirf	03	36	8c24d9883a6c	n/a	0.0639371	0.0	0.0	0.0	-2.99552	n/a	-0.66	0.75
+sub-04/nirs/sub-04_task-auditorydiscomfort_nirs.snirf	04	36	8c24d9883a6c	n/a	0.101545	0.0	0.0	0.0	-3.06445	n/a	0.0	0.29
+sub-05/nirs/sub-05_task-auditorydiscomfort_nirs.snirf	05	36	8c24d9883a6c	n/a	0.190219	0.0	0.0	0.0	-3.09001	n/a	1.56	0.12
+sub-07/nirs/sub-07_task-auditorydiscomfort_nirs.snirf	07	36	8c24d9883a6c	n/a	0.143168	0.0	0.0	0.0	-3.28503	n/a	0.73	-1.18
+sub-08/nirs/sub-08_task-auditorydiscomfort_nirs.snirf	08	36	8c24d9883a6c	n/a	0.0722774	0.0	0.0	0.0	-3.10469	n/a	-0.51	0.02
+sub-10/nirs/sub-10_task-auditorydiscomfort_nirs.snirf	10	36	8c24d9883a6c	n/a	0.141122	0.0	0.0	0.0	-3.17123	n/a	0.69	-0.42
+sub-11/nirs/sub-11_task-auditorydiscomfort_nirs.snirf	11	36	8c24d9883a6c	n/a	0.0536778	0.0	0.0	0.0	-3.10757	n/a	-0.84	0.0

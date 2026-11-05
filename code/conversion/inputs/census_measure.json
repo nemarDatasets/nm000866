@@ -1,0 +1,230 @@
+{
+ "cid": "osf:s9eyv",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/s9eyv",
+ "time": "2026-11-04T13:54:46Z",
+ "recordings": [
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N7A_oxyhb.txt",
+   "size": 2148320,
+   "n_samples": 7420,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7420 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N11A_oxyhb.txt",
+   "size": 2054940,
+   "n_samples": 7097,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7097 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N4A_deoxyhb.txt",
+   "size": 2062770,
+   "n_samples": 7124,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7124 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N4A_oxyhb.txt",
+   "size": 2062770,
+   "n_samples": 7124,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7124 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N2A_deoxyhb.txt",
+   "size": 2219950,
+   "n_samples": 7668,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7668 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N11A_deoxyhb.txt",
+   "size": 2054940,
+   "n_samples": 7097,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7097 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N3A_oxyhb.txt",
+   "size": 2139910,
+   "n_samples": 7391,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7391 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N8A_oxyhb.txt",
+   "size": 2170070,
+   "n_samples": 7495,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7495 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N1A_deoxyhb.txt",
+   "size": 2161370,
+   "n_samples": 7465,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7465 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N8A_deoxyhb.txt",
+   "size": 2170070,
+   "n_samples": 7495,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7495 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N10A_oxyhb.txt",
+   "size": 2142230,
+   "n_samples": 7399,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7399 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N10A_deoxyhb.txt",
+   "size": 2142230,
+   "n_samples": 7399,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7399 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N2A_oxyhb.txt",
+   "size": 2219950,
+   "n_samples": 7668,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7668 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N1A_oxyhb.txt",
+   "size": 2161370,
+   "n_samples": 7465,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7465 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N3A_deoxyhb.txt",
+   "size": 2139910,
+   "n_samples": 7391,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7391 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N5A_deoxyhb.txt",
+   "size": 2241410,
+   "n_samples": 7742,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7742 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N5A_oxyhb.txt",
+   "size": 2241410,
+   "n_samples": 7742,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7742 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  },
+  {
+   "format": "generic:txt",
+   "path": "github/NIRSdata/N7A_deoxyhb.txt",
+   "size": 2148320,
+   "n_samples": 7420,
+   "fs": null,
+   "fs_src": "",
+   "n_series": 18,
+   "duration_s": null,
+   "why": "7420 rows x 18 cols, fs=None (), dur=Nones, tokens=[]"
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "txt": 27,
+  "m": 2,
+  "md": 1,
+  "xlsx": 1
+ },
+ "n_files": 31,
+ "bytes": 38855676,
+ "n_entries": 31,
+ "bids_dirs": [],
+ "kind_counts": {
+  "readme": 1,
+  "generic": 28
+ },
+ "generic_derivative_skipped": 0,
+ "generic_candidates": 28,
+ "state": "measured",
+ "seconds": 9.2,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

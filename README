@@ -77,3 +77,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - event codes kept as the two flag columns ('10' = condition 1, '01' = condition 2, '11' = attention per the analysis script comments); flag columns 4-9 are all zero in the inspected file and not used.
 - task label 'auditorydiscomfort' from README 'Study 2 = NIRS responses to uncomfortable sounds'.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_s9eyv/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.visres.2025.108655

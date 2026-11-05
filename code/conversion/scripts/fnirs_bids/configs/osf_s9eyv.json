@@ -1,0 +1,78 @@
+{
+ "reader": "table",
+ "include_regex": "NIRSdata/N\\d+A_(?:oxy|deoxy)hb\\.txt$",
+ "group": {
+  "key_regex": "(?P<key>N\\d+A)_(?:oxy|deoxy)hb\\.txt$",
+  "add_files": [
+   [
+    "_(?:de)?oxyhb\\.txt$",
+    "_event.txt"
+   ]
+  ],
+  "roles": {
+   "oxy": {
+    "regex": "_oxyhb\\.txt$",
+    "table": {
+     "kind": "csv",
+     "sep": " ",
+     "header": false,
+     "fs": 10.172526041666666,
+     "fs_source": "release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\")",
+     "kind_map": {
+      "HbO": "."
+     }
+    }
+   },
+   "deoxy": {
+    "regex": "_deoxyhb\\.txt$",
+    "table": {
+     "kind": "csv",
+     "sep": " ",
+     "header": false,
+     "fs": 10.172526041666666,
+     "fs_source": "release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\")",
+     "kind_map": {
+      "HbR": "."
+     }
+    }
+   }
+  },
+  "events": {
+   "regex": "_event\\.txt$",
+   "sample_col": 0,
+   "code_cols": [
+    1,
+    2
+   ],
+   "index_base": 1
+  }
+ },
+ "table": {
+  "kind": "csv",
+  "sep": " ",
+  "header": false,
+  "fs": 10.172526041666666,
+  "fs_source": "release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\")",
+  "kind_map": {
+   "HbO": "."
+  }
+ },
+ "subject_regex": "N(\\d+)A_",
+ "task": "auditorydiscomfort",
+ "table_note": "per participant three headerless whitespace text files in github/NIRSdata: N<k>A_oxyhb.txt and N<k>A_deoxyhb.txt (time x 18 channels) and N<k>A_event.txt (column 1 = sample row, columns 2-3 = condition flags) form one recording. README.md: \"Raw NIRS data that includes oxy and deoxyhaemodynamic responses and event information in separate text files for each participant\". Events: the analysis script reads column 1 as a 1-based row index into the signal (\"dataS{z,j}(oneTrig(i):...\"), condition from columns 2-3 (\"% 1 = 10  % 2 = 01  % 5 = 11 attention\"); trial_type = the two flags ('10', '01', '11').",
+ "known_gaps": [
+  "no source/detector pairs in the release: source/detector indices are the channel numbers 1-18 (column order)",
+  "signal unit not stated -> n/a; device and wavelengths not stated in the release (paper Haigh, Haggerty & Delgado 2025 Vision Research 234:108655 not retrieved)",
+  "event codes kept as the two flag columns ('10' = condition 1, '01' = condition 2, '11' = attention per the analysis script comments); flag columns 4-9 are all zero in the inspected file and not used",
+  "task label 'auditorydiscomfort' from README 'Study 2 = NIRS responses to uncomfortable sounds'"
+ ],
+ "source_doi": "10.17605/OSF.IO/S9EYV",
+ "source_doi_evidence": "release github/README.md: \"Project doi: https://doi.org/10.17605/OSF.IO/S9EYV\"",
+ "participants_note": [
+  "The release holds NIRS recordings of 9 participants (Study 2; the analysis script lists N1A, N2A, N3A, N4A, N5A, N7A, N8A, N10A, N11A). The paper's sample description of 62 participants is not repeated here because it may refer to Study 1."
+ ],
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)",
+  "There are no source/detector pairs in the release (indices are the channel numbers)"
+ ]
+}

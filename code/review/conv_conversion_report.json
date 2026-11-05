@@ -1,0 +1,556 @@
+{
+  "id": "osf_s9eyv",
+  "cid": "osf:s9eyv",
+  "format": "table",
+  "formats_seen": {
+    "table": 18,
+    "duplicates_by_fingerprint": 0
+  },
+  "n_selected": 9,
+  "recordings": [
+    {
+      "bids": "sub-10/nirs/sub-10_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7387,
+      "n_times_out": 7387,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 20,
+      "events_out": 20,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7387,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 20,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 20,
+      "events_tsv": 20,
+      "events_max_onset_s": 679.084032,
+      "events_min_onset_s": 42.860544,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 726.172,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-11/nirs/sub-11_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7086,
+      "n_times_out": 7086,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 21,
+      "events_out": 21,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7086,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 21,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 21,
+      "events_tsv": 21,
+      "events_max_onset_s": 649.691136,
+      "events_min_onset_s": 24.379392,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 696.582,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-01/nirs/sub-01_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7453,
+      "n_times_out": 7453,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 21,
+      "events_out": 21,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7453,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 21,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 21,
+      "events_tsv": 21,
+      "events_max_onset_s": 675.053568,
+      "events_min_onset_s": 26.836992,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 732.66,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-02/nirs/sub-02_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7655,
+      "n_times_out": 7655,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 18,
+      "events_out": 18,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7655,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 18,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 18,
+      "events_tsv": 18,
+      "events_max_onset_s": 706.019328,
+      "events_min_onset_s": 69.599232,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 752.517,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-03/nirs/sub-03_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7379,
+      "n_times_out": 7379,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 21,
+      "events_out": 21,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7379,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 21,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 21,
+      "events_tsv": 21,
+      "events_max_onset_s": 691.863552,
+      "events_min_onset_s": 36.175872,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 725.385,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-04/nirs/sub-04_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7113,
+      "n_times_out": 7113,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 21,
+      "events_out": 21,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7113,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 21,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 21,
+      "events_tsv": 21,
+      "events_max_onset_s": 653.23008,
+      "events_min_onset_s": 20.742144,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 699.236,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-05/nirs/sub-05_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7729,
+      "n_times_out": 7729,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 20,
+      "events_out": 20,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7729,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 20,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 20,
+      "events_tsv": 20,
+      "events_max_onset_s": 709.951488,
+      "events_min_onset_s": 73.531392,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 759.792,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-07/nirs/sub-07_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7408,
+      "n_times_out": 7408,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 21,
+      "events_out": 21,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7408,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 21,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 21,
+      "events_tsv": 21,
+      "events_max_onset_s": 705.527808,
+      "events_min_onset_s": 30.277632,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 728.236,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    },
+    {
+      "bids": "sub-08/nirs/sub-08_task-auditorydiscomfort_nirs.snirf",
+      "format": "table",
+      "src_exts": [
+        "txt",
+        "txt",
+        "txt"
+      ],
+      "source_files": 3,
+      "n_times_src": 7483,
+      "n_times_out": 7483,
+      "n_ch_src": 36,
+      "n_ch_out": 36,
+      "n_times_ok": true,
+      "n_ch_ok": true,
+      "time_equal": true,
+      "data_exact": true,
+      "data_max_abs_diff": 0.0,
+      "data_close": true,
+      "fs_src": 10.172526041668258,
+      "fs_out": 10.172526041668258,
+      "fs_ok": true,
+      "channels_equal": true,
+      "events_src": 20,
+      "events_out": 20,
+      "ok": true,
+      "mne_ok": true,
+      "mne_n_times": 7483,
+      "mne_n_ch": 36,
+      "notes": [
+        "one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file",
+        "signal table without a probe layout: source/detector indices are the table channel numbers",
+        "time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: \"sample = 10.172526041666666;\" used as the rate (\"x = 0:1/sample:35;\", \"window = round(35*sample);\", \"Fs=sample/2; % sample rate\"))",
+        "hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged",
+        "probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11))"
+      ],
+      "events_stats": {
+        "raw_rows": 20,
+        "placeholder_rows": 0,
+        "duplicate_rows": 0
+      },
+      "events_from": "reader_stim",
+      "events_expected": 20,
+      "events_tsv": 20,
+      "events_max_onset_s": 690.192384,
+      "events_min_onset_s": 51.019776,
+      "events_onset_unparsable": 0,
+      "fs": 10.1725,
+      "duration_s": 735.609,
+      "pos_dim": 0,
+      "n_channels": 36,
+      "types": {
+        "NIRSCWHBO": 18,
+        "NIRSCWHBR": 18
+      }
+    }
+  ],
+  "errors": [],
+  "subject_rules": {
+    "regex": 9
+  },
+  "subjects": 9,
+  "subjects_census": "unknown",
+  "subjects_expected": null,
+  "events_beyond_recording_ok": [],
+  "hours": 1.821,
+  "n_ok": 9,
+  "n_fail": 0,
+  "n_source_unusable": 0,
+  "allow_failures": false,
+  "rt_all": true,
+  "seconds": 6.1,
+  "facts": {
+    "wavelengths": {
+      "value": [
+        760,
+        850
+      ],
+      "confidence": "device-spec"
+    },
+    "device": {
+      "value": "NIRx NIRSport2 (Aurora acquisition)",
+      "confidence": "paper"
+    },
+    "sampling_frequency": {
+      "value": 10.172526041666666,
+      "confidence": "stated"
+    },
+    "hb_unit": {
+      "value": "mM",
+      "confidence": "derived-from-data"
+    },
+    "layout": {
+      "value": "18 columns per file (paper: 8-channel montage, 2 emitters + 2 detectors per hemisphere over TP7/TP8); column->pair map not stated",
+      "confidence": "stated"
+    }
+  }
+}
