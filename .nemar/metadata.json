@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sarah M Haigh": {
+      "orcid": "0000-0003-2400-4412"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/OSF.IO/S9EYV",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.visres.2025.108655",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000866",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000866",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS of auditory discomfort and visual sensitivity (Haigh et al. 2025)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "19.99 MB (10 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxy- and deoxyhaemoglobin responses from 9 participants performing an auditory discomfort task, collected to examine the relationship between auditory discomfort and visual sensitivity. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release accompanying a Vision Research paper. Hemoglobin concentration signals and condition event markers are provided per participant.",
+  "methods_description": "Data were recorded with an 8-channel NIRx NIRSport2 system (Aurora acquisition) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Oxy- and deoxyhaemoglobin tables and event files were converted to SNIRF without filtering, resampling or rescaling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "auditory discomfort"
+    },
+    {
+      "term": "visual sensitivity"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "sensory discomfort"
+    }
+  ],
+  "source_hash": "9091e9f77bffb8fbe4cdf1e1bdc790f66593068f57ff47c2e20f705d2783d13a"
+}
