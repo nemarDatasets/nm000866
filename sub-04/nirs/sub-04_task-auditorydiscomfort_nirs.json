@@ -1,0 +1,48 @@
+{
+  "TaskName": "auditorydiscomfort",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 36,
+  "NIRSSourceOptodeCount": 18,
+  "NIRSDetectorOptodeCount": 18,
+  "RecordingDuration": 699.236,
+  "RecordingType": "continuous",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "device-spec",
+      "Source": "https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11)",
+      "Quote": "Illumination type LED | LED | LASER ... Source wavelengths (nm) 760/850 | 760/850 | 785/830 (columns: Single device | Multi-device mode | With Borealis)",
+      "Note": "Paper: \"An 8-channel NIRSport 2 ... from NIRx\", recorded with Aurora, behavioural lab study (no MRI) -> LED single-device 760/850; laser 785/830 only with Borealis (MRI)."
+    },
+    "device": {
+      "Value": "NIRx NIRSport2 (Aurora acquisition)",
+      "Confidence": "paper",
+      "Source": "Vision Research 2025 234:108655 doi:10.1016/j.visres.2025.108655, PMC12249521 (NCBI efetch), Equipment and Data Analysis",
+      "Quote": "An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz was used to measure the change in oxy- and deoxyhaemoglobin response ... Data were recorded using Aurora from NIRx."
+    },
+    "sampling_frequency": {
+      "Value": 10.172526041666666,
+      "Confidence": "stated",
+      "Source": "a release file (.m) line 9",
+      "Quote": "sample = 10.172526041666666;",
+      "Note": "paper: \"sampling at 10.17Hz\""
+    },
+    "hb_unit": {
+      "Value": "mM",
+      "Confidence": "derived-from-data",
+      "Source": "test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md)",
+      "Quote": "T2 HbO range5-95 0.001637 -> mM 1.6 uM (in range), mM*cm 0.09 uM (3.3x below lower), mM*mm 0.009 uM, uM 0.0016 uM, M 1600 uM; cardiac p-p 0.000478 (SNR 22.7, clear peak) -> mM 0.48 uM (in range), mM*cm 0.027 uM (1.9x below). T3 n/a (no positions). T4 HbO/HbR std ratio 2.80 (typical 2-3), corr -0.35. T5 release script AuditoryNIRS_analysis.m sets no unit; NIRx convention mmol/l.",
+      "Note": "Decision mM (medium): mM puts both the slow-wave range and the cardiac pulsation inside the physiological ranges; the next candidate (mM*cm) falls 2-3x below both; others >10x off. Margin <3x on cardiac and no test 3 -> medium. Candidates: M; mM; uM; mM*cm; mM*mm."
+    },
+    "layout": {
+      "Value": "18 columns per file (paper: 8-channel montage, 2 emitters + 2 detectors per hemisphere over TP7/TP8); column->pair map not stated",
+      "Confidence": "stated",
+      "Source": "PMC12249521 + data files",
+      "Quote": "Two emitters and two detectors were placed over TP7 and TP8 in a grid.",
+      "Note": "18 columns vs \"8-channel\" not explained in release or paper."
+    }
+  }
+}

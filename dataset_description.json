@@ -1,0 +1,29 @@
+{
+  "Name": "fNIRS of auditory discomfort and visual sensitivity (Haigh et al. 2025)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Sarah M Haigh"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/OSF.IO/S9EYV",
+    "https://osf.io/s9eyv",
+    "https://doi.org/10.1016/j.visres.2025.108655"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "2d263f964f",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17605/OSF.IO/S9EYV",
+      "URL": "https://osf.io/s9eyv"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.visres.2025.108655)."
+}

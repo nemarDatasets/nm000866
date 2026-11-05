@@ -1,0 +1,79 @@
+# Auditory Discomfort and Visual Sensitivity (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Stimuli, data, and code for the paper: Sarah M Haigh, Jasmine A Haggerty, &amp; Aimee Delgado (2025). Auditory Discomfort and Visual Sensitivity. Vision Research: Special Issue on Sensory Discomfort, 234, 108655. https://doi.org/10.1016/j.visres.2025.108655. See: [...]
+
+## Source
+
+- Repository: osf (osf:s9eyv)
+- Dataset DOI: https://doi.org/10.17605/OSF.IO/S9EYV (from the release, dataset config)
+- URL: https://osf.io/s9eyv
+- Creators (repository metadata): Sarah M Haigh
+- Publication year: 2024
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
+- Associated paper: doi:10.1016/j.visres.2025.108655 (Auditory discomfort and visual sensitivity) [repository metadata (DOI in repository text)]
+
+## Contents of this copy
+
+- Recordings converted: 9 of 9 selected (table files in the release); subjects: 9; total duration: 1.821 h.
+- fNIRS recording files found by the census, by format: {'table': 18}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'m': 2, 'xlsx': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): auditorydiscomfort.
+- Signal type (census): Hb concentration (table names/headers).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 162, 'NIRSCWHBR': 162}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+
+## Participants
+
+- participants.tsv lists the 9 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- The release holds NIRS recordings of 9 participants (Study 2; the analysis script lists N1A, N2A, N3A, N4A, N5A, N7A, N8A, N10A, N11A). The paper's sample description of 62 participants is not repeated here because it may refer to Study 1.
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- per participant three headerless whitespace text files in github/NIRSdata: N<k>A_oxyhb.txt and N<k>A_deoxyhb.txt (time x 18 channels) and N<k>A_event.txt (column 1 = sample row, columns 2-3 = condition flags) form one recording. README.md: "Raw NIRS data that includes oxy and deoxyhaemodynamic responses and event information in separate text files for each participant". Events: the analysis script reads column 1 as a 1-based row index into the signal ("dataS{z,j}(oneTrig(i):..."), condition from columns 2-3 ("% 1 = 10  % 2 = 01  % 5 = 11 attention"); trial_type = the two flags ('10', '01', '11').
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 9 of 9 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged; one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file; probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11)); signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: "sample = 10.172526041666666;" used as the rate ("x = 0:1/sample:35;", "window = round(35*sample);", "Fs=sample/2; % sample rate")).
+
+## Data provenance
+
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 760, 850 | https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11) | Illumination type LED / LED / LASER ... Source wavelengths (nm) 760/850 / 760/850 / 785/830 (columns: Single device / Multi-device mode / With Borealis) | device-spec |
+| Device | NIRx NIRSport2 (Aurora acquisition) | Vision Research 2025 234:108655 doi:10.1016/j.visres.2025.108655, PMC12249521 (NCBI efetch), Equipment and Data Analysis | An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz was used to measure the change in oxy- and deoxyhaemoglobin response ... Data were recorded using Aurora from NIRx. | paper |
+| Sampling frequency (Hz) | 10.172526041666666 | a release file (.m) line 9 | sample = 10.172526041666666; | stated |
+| Hemoglobin unit | mM | test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md) | T2 HbO range5-95 0.001637 -> mM 1.6 uM (in range), mM*cm 0.09 uM (3.3x below lower), mM*mm 0.009 uM, uM 0.0016 uM, M 1600 uM; cardiac p-p 0.000478 (SNR 22.7, clear peak) -> mM 0.48 uM (in range), mM*cm 0.027 uM (1.9x below). T3 n/a (no positions). T4 HbO/HbR std ratio 2.80 (typical 2-3), corr -0.35. T5 release script AuditoryNIRS_analysis.m sets no unit; NIRx convention mmol/l. | derived-from-data |
+| Channel layout | 18 columns per file (paper: 8-channel montage, 2 emitters + 2 detectors per h... | PMC12249521 + data files | Two emitters and two detectors were placed over TP7 and TP8 in a grid. | stated |
+
+- Flag: Wavelengths (nm), Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Wavelengths (nm): Paper: "An 8-channel NIRSport 2 ... from NIRx", recorded with Aurora, behavioural lab study (no MRI) -> LED single-device 760/850; laser 785/830 only with Borealis (MRI).
+- Sampling frequency (Hz): paper: "sampling at 10.17Hz"
+- Channel layout: 18 columns vs "8-channel" not explained in release or paper.
+
+## Known issues
+
+- There are no source/detector pairs in the release (indices are the channel numbers).
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 183 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- no source/detector pairs in the release: source/detector indices are the channel numbers 1-18 (column order).
+- device and wavelengths not stated in the release (paper Haigh, Haggerty & Delgado 2025 Vision Research 234:108655 not retrieved).
+- event codes kept as the two flag columns ('10' = condition 1, '01' = condition 2, '11' = attention per the analysis script comments); flag columns 4-9 are all zero in the inspected file and not used.
+- task label 'auditorydiscomfort' from README 'Study 2 = NIRS responses to uncomfortable sounds'.
+
