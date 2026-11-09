@@ -28,5 +28,11 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.visres.2025.108655).",
   "EthicsApprovals": [
     "Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057)"
+  ],
+  "Funding": [
+    "National Institute of Mental Health, R15MH122935",
+    "National Institute of General Medical Sciences, PG20GM103650",
+    "National Institute of Mental Health, MH122935",
+    "National Institutes of Health"
   ]
 }
