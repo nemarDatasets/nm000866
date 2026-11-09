@@ -44,5 +44,7 @@
       "Quote": "Two emitters and two detectors were placed over TP7 and TP8 in a grid.",
       "Note": "18 columns vs \"8-channel\" not explained in release or paper."
     }
-  }
+  },
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport 2"
 }

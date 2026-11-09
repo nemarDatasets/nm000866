@@ -1,0 +1,256 @@
+{
+ "nm": "nm000866",
+ "written_utc": "2026-11-08T16:55:52Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000866",
+  "branch": "main",
+  "sha": "eb9e6d1cbd99f43d7b4224d462b49403e849ffa0",
+  "commit_date": "2026-11-05T18:50:37+00:00",
+  "commit_subject": "1.0.1: add sourcedata/ (original release, 31 files), code/ (conversion code 2d263f964f, review, gate), code/qc/ (units, channels)",
+  "cloned_utc": "2026-11-08T15:30:24Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1016/j.visres.2025.108655",
+  "title": "Auditory discomfort and visual sensitivity",
+  "source_kind": "NCBI PMC efetch (OA JATS)",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521",
+  "indexed_text": "text/nm000866__0.txt",
+  "kind": "paper",
+  "first_author": "Sarah M. Haigh",
+  "year": 2025,
+  "licence_of_this_copy": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
+  "plain_text": "text/nm000866.txt",
+  "meta": "text/nm000866.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "OSF s9eyv 'Auditory Discomfort and Visual Sensitivity': Study 2 = NIRS responses to uncomfortable sounds, raw NIRS text files per participant",
+    "deposit": "ReferencesAndLinks https://doi.org/10.17605/OSF.IO/S9EYV and https://doi.org/10.1016/j.visres.2025.108655",
+    "quote": "Study 2 = NIRS responses to uncomfortable sounds Stimulus script and NIRS analysis script included",
+    "location": "attached document github/README.md > README.md",
+    "source": "https://api.datacite.org/dois/10.17605%2FOSF.IO%2FS9EYV [repository record (DataCite / repository API + attached release documents); paper doi:10.17605/OSF.IO/S9EYV; attached document github/README.md > README.md, paragraph 10 of text/nm000866__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "nine participants (NIRS study)",
+    "deposit": "9 sub-* folders, 9 recordings",
+    "quote": "Nine participants took part (mean age 21 years old, SD=1.9 years; 6 females, 3 males) took part in a 45 minute near infrared spectroscopy (NIRS) study",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "2 Hz vs 16 Hz amplitude-modulated tones (auditory discomfort)",
+    "deposit": "TaskName auditorydiscomfort",
+    "quote": "Both were 1kHz pure tones presented for 2s that were modulated in amplitude at 100% by a 2Hz or a 16Hz sinusoidal wave",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Stimuli",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Stimuli, paragraph 32 of text/nm000866__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "NIRx NIRSport 2, 8 channels, 10.17 Hz, over TP7/TP8",
+    "deposit": "18 pairs per file, 10.1725 Hz (atlas NIRx NIRSport 2)",
+    "quote": "An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34 of text/nm000866__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Haigh S. M. et al.",
+    "deposit": "Authors: Sarah M Haigh"
+   },
+   {
+    "what": "dates",
+    "paper": "Vision Research 2025",
+    "deposit": "Name '(Haigh et al. 2025)'"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "NIRx",
+    "quote": "An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSport 2",
+    "quote": "An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.1725,
+    "file": "sub-01/nirs/sub-01_task-auditorydiscomfort_nirs.json (SamplingFrequency; 1 distinct value(s) over 9 sidecars)"
+   },
+   "paper": {
+    "value": 10.17,
+    "quote": "An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34 of text/nm000866__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 18,
+    "file": "sub-01/nirs/sub-01_task-auditorydiscomfort_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34 of text/nm000866__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "the files hold 18 source-detector pairs"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "TP7",
+     "TP8"
+    ],
+    "quote": "Two emitters and two detectors were placed over TP7 and TP8 in a grid.",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "left auditory cortex",
+     "right auditory cortex"
+    ],
+    "quote": "to measure the change in oxy- and deoxyhaemoglobin response over left and right auditory cortex",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 9,
+    "file": "sub-* folders (9); participants.tsv rows 9"
+   },
+   "paper": {
+    "value": 9,
+    "quote": "Nine participants took part (mean age 21 years old, SD=1.9 years; 6 females, 3 males)",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 21,
+    "quote": "Nine participants took part (mean age 21 years old, SD=1.9 years; 6 females, 3 males)",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 1.9,
+    "quote": "Nine participants took part (mean age 21 years old, SD=1.9 years; 6 females, 3 males)",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "Nine participants took part (mean age 21 years old, SD=1.9 years; 6 females, 3 males)",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "All participants were older than 18 years old, did not report having a neurological or psychiatric condition",
+    "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+    "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Institutional Review Board at the University of Nevada, Reno",
+   "quote": "Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057)",
+   "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+  },
+  "protocol_number": {
+   "value": "1333057",
+   "quote": "Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057)",
+   "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+  },
+  "consent": {
+   "value": "written consent",
+   "quote": "Participants gave their written consent to take part.",
+   "location": "Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants",
+   "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12249521 [NCBI PMC efetch (OA JATS); paper doi:10.1016/j.visres.2025.108655; Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31 of text/nm000866__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS of auditory discomfort and visual sensitivity (Haigh et al. 2025)",
+  "parsed": {
+   "surname": "Haigh",
+   "year": 2025
+  },
+  "document_first_author": "Sarah M. Haigh",
+  "document_year": 2025,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "This file is available for text mining. It may also be used consistent with the ",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "vague",
+   "why": "no standard placement system named"
+  },
+  "cap_rule": "no holder fact"
+ }
+}
