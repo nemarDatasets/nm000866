@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS of auditory discomfort and visual sensitivity (Haigh et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from nine participants performing an auditory discomfort task, collected to examine the relationship between auditory discomfort and visual sensitivity. Oxy- and deoxyhaemoglobin concentration changes were recorded with a NIRx NIRSport2 system over temporal regions and converted to BIDS-NIRS (SNIRF) format. This is a BIDS conversion of the public OSF release (creator listed in the repository: Sarah M Haigh) accompanying the Vision Research paper by Haigh, Haggerty and Delgado (2025). Jasmine A Haggerty and Aimee Delgado are co-authors of the paper but are not listed as creators of the OSF data release, so they are credited here rather than in the dataset author list.",
-  "methods_description": "Haemodynamic responses were measured with a NIRx NIRSport2 system (760/850 nm) sampled at about 10.17 Hz and recorded with Aurora software. The paper describes an 8-channel montage with two emitters and two detectors placed over TP7 and TP8, but the released tables contain 18 channel columns per file (9 HbO, 9 HbR); the data were kept as released. Oxy- and deoxyhaemoglobin tables and event files per participant were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from nine participants performing an auditory discomfort task, collected to examine the relationship between auditory discomfort and visual sensitivity. Hemoglobin concentration signals (oxy- and deoxyhemoglobin) were recorded with a NIRx NIRSport2 system at about 10.17 Hz and converted to BIDS-NIRS (SNIRF). It is a BIDS conversion of the public OSF release accompanying the Vision Research paper by Haigh, Haggerty and Delgado (2025). Note that the paper describes an 8-channel montage over TP7/TP8, whereas the released files contain 18 channel columns per recording; the data were kept as released. The hemoglobin unit (mM) and the wavelengths (760/850 nm) are inferred from the data and the device specification, not stated by the release.",
+  "methods_description": "Hemoglobin concentration changes were recorded with a NIRx NIRSport2 system (Aurora acquisition software; 760/850 nm LEDs) at approximately 10.17 Hz over bilateral temporal sites (TP7/TP8) during an auditory discomfort task. Event markers encoded the condition flags. Source tables were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,15 @@
       "term": "visual sensitivity"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemodynamic response"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "sensory discomfort"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -73,5 +75,26 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "55bb2346f0059784945003dfa3e498cd1c5d779d001b379c29414aee102fb992"
+  "funding_references": [
+    {
+      "funder_name": "National Institutes of Health"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "R15MH122935"
+    },
+    {
+      "funder_name": "National Institute of General Medical Sciences",
+      "award_number": "PG20GM103650"
+    },
+    {
+      "funder_name": "National Institute of Mental Health",
+      "award_number": "MH122935"
+    },
+    {
+      "funder_name": "National Institute of General Medical Sciences",
+      "award_number": "P20GM103650"
+    }
+  ],
+  "source_hash": "8c677309c13c68483b26906db665ea38246c9be87d762c684f2beb4164f13920"
 }
