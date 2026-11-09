@@ -1,11 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of auditory discomfort and visual sensitivity (Haigh et al. 2025)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from nine participants performing an auditory discomfort task, collected to examine the relationship between auditory discomfort and visual sensitivity. Oxy- and deoxyhaemoglobin concentration changes were recorded with a NIRx NIRSport2 system over temporal regions and converted to BIDS-NIRS (SNIRF) format. This is a BIDS conversion of the public OSF release (creator listed in the repository: Sarah M Haigh) accompanying the Vision Research paper by Haigh, Haggerty and Delgado (2025). Jasmine A Haggerty and Aimee Delgado are co-authors of the paper but are not listed as creators of the OSF data release, so they are credited here rather than in the dataset author list.",
+  "methods_description": "Haemodynamic responses were measured with a NIRx NIRSport2 system (760/850 nm) sampled at about 10.17 Hz and recorded with Aurora software. The paper describes an 8-channel montage with two emitters and two detectors placed over TP7 and TP8, but the released tables contain 18 channel columns per file (9 HbO, 9 HbR); the data were kept as released. Oxy- and deoxyhaemoglobin tables and event files per participant were converted to SNIRF without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Sarah M Haigh": {
       "orcid": "0000-0003-2400-4412"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "auditory discomfort"
+    },
+    {
+      "term": "visual sensitivity"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "sensory discomfort"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/OSF.IO/S9EYV",
@@ -28,45 +53,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "fNIRS of auditory discomfort and visual sensitivity (Haigh et al. 2025)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "19.99 MB (10 files)"
+    "57.05 MB (41 files)"
   ],
   "formats": [
     ".json",
+    ".m",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".xlsx"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxy- and deoxyhaemoglobin responses from 9 participants performing an auditory discomfort task, collected to examine the relationship between auditory discomfort and visual sensitivity. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release accompanying a Vision Research paper. Hemoglobin concentration signals and condition event markers are provided per participant.",
-  "methods_description": "Data were recorded with an 8-channel NIRx NIRSport2 system (Aurora acquisition) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Oxy- and deoxyhaemoglobin tables and event files were converted to SNIRF without filtering, resampling or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "auditory discomfort"
-    },
-    {
-      "term": "visual sensitivity"
-    },
-    {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "sensory discomfort"
-    }
-  ],
-  "source_hash": "9091e9f77bffb8fbe4cdf1e1bdc790f66593068f57ff47c2e20f705d2783d13a"
+  "source_hash": "55bb2346f0059784945003dfa3e498cd1c5d779d001b379c29414aee102fb992"
 }
