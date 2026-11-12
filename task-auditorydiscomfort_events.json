@@ -8,7 +8,12 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "01": "1 kHz tone, fast 16 Hz modulation (trigger 2, condition 2)",
+      "10": "1 kHz tone, slow 2 Hz modulation (trigger 1, condition 1)",
+      "11": "attention catch trial (trigger 5)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
