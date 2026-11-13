@@ -2,7 +2,7 @@
 
 - Paper: Sarah M. Haigh (first author) (2025). Auditory discomfort and visual sensitivity. Vision Research. https://doi.org/10.1016/j.visres.2025.108655
 - Association: confirmed (data statement: OSF s9eyv 'Auditory Discomfort and Visual Sensitivity': Study 2 = NIRS responses to uncomfortable sounds, raw NIRS text files per participant / [...]; N: nine participants (NIRS study) / deposit 9 sub-* folders, 9 recordings; task: 2 Hz vs 16 Hz amplitude-modulated tones (auditory discomfort) / deposit TaskName auditorydiscomfort; device: NIRx NIRSport 2, 8 channels, 10.17 Hz, over TP7/TP8 / deposit 18 pairs per file, 10.1725 Hz (atlas NIRx NIRSport 2); authors: Haigh S. M. et al. / deposit Authors: Sarah M Haigh).
-- Match made by the facts lane against commit eb9e6d1cbd99f43d7b4224d462b49403e849ffa0; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit eb9e6d1cbd99 of this dataset.
 - Licence of the copy used: This file is available for text mining. It may also be used consistent with the  (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
