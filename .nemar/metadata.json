@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS responses to uncomfortable amplitude-modulated tones in relation to visual sensitivity (Haigh et al. 2025)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxy- and deoxyhaemoglobin responses to uncomfortable amplitude-modulated auditory tones, collected to examine the relationship between auditory discomfort and visual sensitivity. It includes recordings from 9 participants (Study 2), converted to BIDS-NIRS in SNIRF format. The data release is credited to Sarah M Haigh (repository creator); the associated Vision Research paper (2025) is by Sarah M Haigh, Jasmine A Haggerty and Aimee Delgado, and is listed as a related publication. Note: the paper describes an 8-channel montage, whereas the deposited data files contain 18 channel columns per recording; the data were kept as released.",
-  "methods_description": "Recordings were acquired with an NIRx NIRSport2 system (Aurora software) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Hemoglobin concentration tables (HbO/HbR) were converted to SNIRF with event markers coding the stimulus conditions. No filtering, resampling or cropping was applied.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of oxy- and deoxyhaemoglobin responses to uncomfortable amplitude-modulated auditory tones, collected to examine the relationship between auditory discomfort and visual sensitivity. It includes 9 participants recorded with a NIRx NIRSport2 system over temporal regions (TP7 and TP8), converted to BIDS-NIRS (SNIRF). The data accompany a Vision Research paper on sensory discomfort by Haigh, Haggerty and Delgado (2025). Note: the deposited files contain 18 channels per recording, whereas the paper describes an 8-channel montage; this discrepancy is not explained by the release or paper, and the data were kept as released.",
+  "methods_description": "Haemodynamic responses were recorded with an NIRx NIRSport2 system (LED, 760/850 nm) using Aurora acquisition at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Participants listened to amplitude-modulated tones while event markers coded the conditions. Hemoglobin signal tables were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,28 +16,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "auditory discomfort"
     },
     {
       "term": "visual sensitivity"
     },
     {
-      "term": "amplitude-modulated tones"
-    },
-    {
       "term": "hemoglobin"
     },
     {
-      "term": "sensory discomfort"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "auditory stimulation"
-    },
-    {
-      "term": "temporal cortex"
+      "term": "amplitude-modulated tones"
     }
   ],
   "related_identifiers": [
@@ -103,5 +96,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "f4289b58066b6384a7441d61b2e5d655ef2e9dcedff1b30b219558b1ce4c5248"
+  "source_hash": "9d15a235190995d3a11e0c3c1ba9a2028da96db8edc968a2e7a03a61114505d9"
 }
