@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS responses to uncomfortable amplitude-modulated tones in relation to visual sensitivity (Haigh et al. 2025)",
-  "description": "This dataset contains fNIRS recordings of oxy- and deoxyhaemoglobin responses to uncomfortable amplitude-modulated auditory tones, collected to examine the relationship between auditory discomfort and visual sensitivity. It comprises 9 participants from Study 2, recorded with a NIRx NIRSport2 system at about 10.17 Hz over temporal regions and converted to BIDS-NIRS (SNIRF). Event markers encode the stimulus and attention conditions.",
-  "methods_description": "Haemodynamic responses were recorded with an NIRx NIRSport2 system (760/850 nm, about 10.17 Hz sampling, Aurora acquisition software) with emitters and detectors placed over TP7 and TP8. Participants listened to uncomfortable amplitude-modulated tones. Source signal tables of HbO and HbR were converted to SNIRF without filtering or resampling.",
+  "title": "Auditory Discomfort and Visual Sensitivity (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 9 participants performing an auditory discomfort task, collected to study the relationship between auditory discomfort and visual sensitivity. Oxy- and deoxyhaemoglobin concentration signals and condition event markers were converted to BIDS-NIRS (SNIRF) from a public OSF release. It accompanies a Vision Research paper on sensory discomfort.",
+  "methods_description": "Data were recorded with an NIRx NIRSport2 system (Aurora software) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Hemoglobin concentration tables (HbO/HbR) were converted to SNIRF with 760/850 nm wavelengths, and event codes from separate marker files were converted to stimulus events.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,13 +22,15 @@
       "term": "visual sensitivity"
     },
     {
-      "term": "amplitude-modulated tones"
-    },
-    {
-      "term": "hemoglobin"
+      "term": "hemodynamic response"
     },
     {
       "term": "sensory discomfort"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -88,7 +90,8 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".xlsx"
+    ".xlsx",
+    ".yml"
   ],
-  "source_hash": "874697d33f9404e465f2fce1370b34cc0d499fd369faa9b0bae242b7e7ec603e"
+  "source_hash": "d812f0f963dd2da825865a4035779bca190226fa6a4e30ac3c1cbe4b904af550"
 }
