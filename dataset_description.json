@@ -1,7 +1,7 @@
 {
   "Name": "Auditory Discomfort and Visual Sensitivity (fNIRS)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
     "Sarah M Haigh"
@@ -12,6 +12,10 @@
     "https://doi.org/10.1016/j.visres.2025.108655"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "2d263f964f",
@@ -35,5 +39,5 @@
     "National Institute of Mental Health, MH122935",
     "National Institutes of Health"
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }
