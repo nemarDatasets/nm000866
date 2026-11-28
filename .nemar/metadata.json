@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Discomfort and Visual Sensitivity (fNIRS)",
-  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public fNIRS release from a study of auditory discomfort and visual sensitivity. It contains oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes from 9 participants performing an auditory discomfort task, recorded over temporal regions with a NIRx NIRSport2 system. The values are those of the original release, converted unchanged.",
-  "methods_description": "Haemodynamic responses were recorded with an 8-channel NIRx NIRSport 2 system (Aurora acquisition) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. The released HbO/HbR tables and event files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from nine participants exposed to auditory stimuli that can cause discomfort, collected to examine the link between auditory discomfort and visual sensitivity. It holds oxygenated and deoxygenated haemoglobin concentration changes with event markers for attention-related conditions, converted to BIDS-NIRS (SNIRF) from a public OSF release. The data accompany a Vision Research paper on sensory discomfort.",
+  "methods_description": "Recordings were made with an NIRx NIRSport2 system (760/850 nm LED) using Aurora software at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. The release provides HbO and HbR concentration changes plus event files per participant, which were converted to SNIRF without filtering, resampling, or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,18 +16,21 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "auditory discomfort"
     },
     {
       "term": "visual sensitivity"
     },
     {
-      "term": "haemoglobin concentration"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Fetal Hemoglobin",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005319"
     },
     {
       "term": "sensory discomfort"
@@ -93,5 +96,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "330b39d473aecb51249e3f1ea87c17315453804249be1a8aa452852531f84d05"
+  "source_hash": "918cb4491fe6b1c7dbe0944acb28e5c6c448df51c3d5f2dcee8c1facdc798d8a"
 }
