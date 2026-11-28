@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Discomfort and Visual Sensitivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 9 participants performing an auditory discomfort task, collected to study the relationship between auditory discomfort and visual sensitivity. Oxy- and deoxyhaemoglobin concentration signals and condition event markers were converted to BIDS-NIRS (SNIRF) from a public OSF release. It accompanies a Vision Research paper on sensory discomfort.",
-  "methods_description": "Data were recorded with an NIRx NIRSport2 system (Aurora software) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Hemoglobin concentration tables (HbO/HbR) were converted to SNIRF with 760/850 nm wavelengths, and event codes from separate marker files were converted to stimulus events.",
+  "description": "This dataset is a BIDS-NIRS (SNIRF) conversion of a public fNIRS release from a study of auditory discomfort and visual sensitivity. It contains oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes from 9 participants performing an auditory discomfort task, recorded over temporal regions with a NIRx NIRSport2 system. The values are those of the original release, converted unchanged.",
+  "methods_description": "Haemodynamic responses were recorded with an 8-channel NIRx NIRSport 2 system (Aurora acquisition) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. The released HbO/HbR tables and event files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Sarah M Haigh": {
       "orcid": "0000-0003-2400-4412"
@@ -22,15 +22,15 @@
       "term": "visual sensitivity"
     },
     {
-      "term": "hemodynamic response"
-    },
-    {
-      "term": "sensory discomfort"
+      "term": "haemoglobin concentration"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "sensory discomfort"
     }
   ],
   "related_identifiers": [
@@ -93,5 +93,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "d812f0f963dd2da825865a4035779bca190226fa6a4e30ac3c1cbe4b904af550"
+  "source_hash": "330b39d473aecb51249e3f1ea87c17315453804249be1a8aa452852531f84d05"
 }
