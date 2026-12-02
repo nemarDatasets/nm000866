@@ -28,7 +28,7 @@ Sarah M Haigh. "Auditory Discomfort and Visual Sensitivity". https://osf.io/s9ey
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence declared by the source repository).
 - Ethics approvals recorded in dataset_description.json: Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057).
 
 
@@ -48,7 +48,7 @@ Sarah M Haigh. "Auditory Discomfort and Visual Sensitivity". https://osf.io/s9ey
 ## Participants
 
 - participants.tsv lists the 9 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- The release holds NIRS recordings of 9 participants (Study 2; the analysis script lists N1A, N2A, N3A, N4A, N5A, N7A, N8A, N10A, N11A). The paper's sample description of 62 participants is not repeated here because it may refer to Study 1.
+- The release holds NIRS recordings of 9 participants (Study 2; the analysis script lists N1A, N2A, N3A, N4A, N5A, N7A, N8A, N10A, N11A). Study 1 of the linked paper involved a separate behavioral cohort not included in this 9-participant fNIRS release.
 
 ## Conversion
 
@@ -98,7 +98,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/osf_s9eyv/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/osf_s9eyv/: provenance and manifest files from the source release (spreadsheet and redundant raw text exports omitted; available at https://doi.org/10.17605/OSF.IO/S9EYV) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.

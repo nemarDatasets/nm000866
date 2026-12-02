@@ -1,6 +1,6 @@
 # sourcedata of this NEMAR copy
 
-## osf_s9eyv/: the original release, exactly as downloaded
+## osf_s9eyv/: selected provenance and metadata files from the source release
 
 - Source: osf osf:s9eyv, URL https://osf.io/s9eyv
 - Title (repository metadata): Auditory Discomfort and Visual Sensitivity
@@ -21,3 +21,6 @@ Every original file was screened (archives and office files member by member, HD
 
 - Not included as PDF (licence_not_allowed: the open-access licence does not allow redistribution (None)). Citation: Auditory discomfort and visual sensitivity, Vision Research 2025, https://doi.org/10.1016/j.visres.2025.108655.
 
+## Omitted source files (2026-12-02)
+
+- Omitted 31 source files (including CoOccurringSensitivity.xlsx and redundant raw NIRS text tables) from sourcedata/osf_s9eyv/; converted BIDS SNIRF files are included and originals remain at https://doi.org/10.17605/OSF.IO/S9EYV.
