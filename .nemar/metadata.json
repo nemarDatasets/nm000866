@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "Auditory Discomfort and Visual Sensitivity (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from nine participants performing an auditory discomfort task, collected to study the relationship between auditory discomfort and visual sensitivity. Oxygenated and deoxygenated haemoglobin concentration changes were recorded over bilateral temporal regions (TP7 and TP8) and converted to BIDS-NIRS (SNIRF) from the public OSF release. The data accompany a Vision Research paper on sensory discomfort.",
-  "methods_description": "Haemodynamic responses were recorded with an NIRx NIRSport2 system (Aurora acquisition software, 760/850 nm LEDs) sampling at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Released HbO and HbR concentration tables and event files were converted unchanged to SNIRF 1.1 with condition flags as stimulus events.",
+  "pipeline_stage": "enriched",
+  "title": "Auditory Discomfort and Visual Sensitivity",
+  "description": "This dataset contains derivative functional near-infrared spectroscopy (fNIRS) data from 9 participants (Study 2 only) performing an auditory discomfort task, collected to examine the relationship between auditory discomfort and visual sensitivity. It provides released oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes recorded with an NIRx NIRSport 2 system and converted unchanged to BIDS-NIRS (SNIRF). The data accompany the paper by Haigh, Haggerty and Delgado (2025) in Vision Research, Special Issue on Sensory Discomfort. The source does not describe how concentrations were derived from light intensities, and no probe layout is available.",
+  "methods_description": "Haemodynamic responses were recorded with an 8-channel NIRx NIRSport 2 system using Aurora acquisition at about 10.17 Hz, with wavelengths of 760 and 850 nm. Data are released as HbO and HbR concentration changes with event markers for conditions. Participants gave written consent.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,10 +25,16 @@
       "term": "visual sensitivity"
     },
     {
-      "term": "oxyhaemoglobin"
+      "term": "haemoglobin"
     },
     {
       "term": "sensory discomfort"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -68,6 +74,10 @@
     {
       "funder_name": "National Institute of Mental Health",
       "award_number": "MH122935"
+    },
+    {
+      "funder_name": "National Institute of General Medical Sciences",
+      "award_number": "P20GM103650"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,7 +92,6 @@
     ".json",
     ".m",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -91,5 +100,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "ef61c3246dd53472453e50e058238aaf98d6f1d9b2a7cab657067b985f029d97"
+  "source_hash": "708ccc1a907e47317722db9432742d6bf0e58ee985c8ec98a53c7eb477e408db"
 }
