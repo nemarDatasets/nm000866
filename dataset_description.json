@@ -1,5 +1,5 @@
 {
-  "Name": "Auditory Discomfort and Visual Sensitivity (fNIRS)",
+  "Name": "Auditory Discomfort and Visual Sensitivity",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -25,7 +25,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/OSF.IO/S9EYV",
+      "DOI": "10.17605/OSF.IO/S9EYV",
       "URL": "https://osf.io/s9eyv"
     }
   ],
@@ -39,5 +39,5 @@
     "National Institute of Mental Health, MH122935",
     "National Institutes of Health"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

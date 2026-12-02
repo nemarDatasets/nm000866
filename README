@@ -1,4 +1,4 @@
-# Auditory Discomfort and Visual Sensitivity (fNIRS)
+# Auditory Discomfort and Visual Sensitivity
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.visres.2025.108655-blue)](https://doi.org/10.1016/j.visres.2025.108655)
 
@@ -10,6 +10,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 Stimuli, data, and code for the paper: Sarah M Haigh, Jasmine A Haggerty, &amp; Aimee Delgado (2025). Auditory Discomfort and Visual Sensitivity. Vision Research: Special Issue on Sensory Discomfort, 234, 108655. https://doi.org/10.1016/j.visres.2025.108655. See: [...]
 
+
+## Citation and contact
+
+Sarah M Haigh. "Auditory Discomfort and Visual Sensitivity". https://osf.io/s9eyv. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: osf (osf:s9eyv)
@@ -19,6 +24,17 @@ Stimuli, data, and code for the paper: Sarah M Haigh, Jasmine A Haggerty, &amp; 
 - Publication year: 2024
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
 - Associated paper: doi:10.1016/j.visres.2025.108655 (Auditory discomfort and visual sensitivity) [repository metadata (DOI in repository text)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057).
+
+
+## At a glance
+
+- 9 participant(s); 9 SNIRF recording(s); task(s): auditorydiscomfort; device (sidecar): NIRx NIRSport 2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
