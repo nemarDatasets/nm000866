@@ -6,7 +6,7 @@
 - Title (repository metadata): Auditory Discomfort and Visual Sensitivity
 - Retrieved: 2026-11-03T23:45:19Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode); see LICENCE-source.txt.
-- Files: 31 of 31 original files (38,855,676 of 38,855,676 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 31 of 31 original files (38,855,676 of 38,855,676 bytes), same relative paths as released.
 - Checksums: osf_s9eyv/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 31}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 2 files) are not part of the release and are not included.
 
