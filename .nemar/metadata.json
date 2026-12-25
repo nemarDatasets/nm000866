@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Discomfort and Visual Sensitivity",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 9 participants who listened to comfortable (2 Hz modulated) and uncomfortable (16 Hz modulated) 1 kHz tones, converted to BIDS-NIRS from a public OSF release. The dataset contains oxygenated and deoxygenated haemoglobin concentration changes over 18 channels per chromophore, together with event tables. It supports investigation of the relationship between auditory discomfort and visual sensitivity.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport 2 (Aurora software) at about 10.17 Hz, with emitters and detectors placed over TP7 and TP8. Participants listened to 1 kHz tones modulated at 2 Hz or 16 Hz, with attention catch trials. Released HbO and HbR values were converted unchanged to SNIRF.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 9 participants who listened to comfortable (2 Hz modulated) and uncomfortable (16 Hz modulated) 1 kHz tones, used to study the relationship between auditory discomfort and visual sensitivity. The dataset is a BIDS-NIRS (SNIRF) conversion of a public OSF release and contains oxygenated and deoxygenated haemoglobin concentration changes over 36 channels, plus event tables. Values are unchanged from the source release.",
+  "methods_description": "Recordings were made with a NIRx NIRSport 2 using Aurora, with emitters and detectors placed over TP7 and TP8, at a sampling rate of about 10.17 Hz. Participants listened to 1 kHz tones modulated at 2 Hz or 16 Hz, with attention catch trials. Released HbO and HbR tables were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,10 +22,10 @@
       "term": "visual sensitivity"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
-      "term": "auditory stimulation"
+      "term": "temporal cortex"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3fee180920ffaed700ffbe7de83ee4e96e418ba78c4151687f83ec090f45f175"
+  "source_hash": "f5d7bde563e0fe95d929615c3f0fb279beb30ca22e858f909af9162721dfb2bc"
 }
