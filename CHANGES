@@ -1,4 +1,5 @@
 1.0.17 2026-12-06
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - dated 12 undated CHANGES entr(y/ies) from the git history.
   - version and CHANGES history refreshed; release re-verified (validator, identifier screen, licence check, CI) with no data change.
   - reworded 1 stale Name-change line(s) in CHANGES that named titles other than the current Name.
