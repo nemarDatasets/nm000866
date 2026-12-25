@@ -1,7 +1,7 @@
 # Review packet: osf_s9eyv
 
 - cid: osf:s9eyv | family: table | census format: generic:txt | device: unknown | licence: CC0-1.0 | census hours unknown | census participants unknown
-- BIDS tree: /path/to/project/fnirs-bids-20261104/work/osf_s9eyv/bids
+- BIDS tree: /path/to/project/fnirs-bids-20261104/workdir/osf_s9eyv/bids
 - converter snapshot: /path/to/project/fnirs-bids-20261104/code/2d263f964f/scripts/fnirs_bids (commit 2d263f964f)
 - dataset config: /path/to/project/fnirs-bids-20261104/code/2d263f964f/scripts/fnirs_bids/configs/osf_s9eyv.json
 

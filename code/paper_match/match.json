@@ -22,7 +22,7 @@
   "year": 2025,
   "licence_of_this_copy": "This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.",
   "plain_text": "text/nm000866.txt",
-  "meta": "text/nm000866.meta.json"
+  "meta": "text/metadata.json"
  },
  "association": {
   "verdict": "confirmed",

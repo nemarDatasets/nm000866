@@ -8,7 +8,7 @@ This is a derivative dataset: the release holds oxygenated (HbO) and deoxygenate
 
 - 9 participants, 9 SNIRF recordings (one per participant), no sessions.
 - 36 channels per recording: 18 HbO and 18 HbR.
-- Sampling rate 10.1725 Hz; 1.821 h in total.
+- Sampling rate 10.1725 Hz (10.17 Hz in the paper); 1.821 h in total.
 - 183 events.
 
 ## Source
