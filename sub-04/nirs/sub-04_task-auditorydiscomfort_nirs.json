@@ -33,7 +33,7 @@
     "hb_unit": {
       "Value": "mM",
       "Confidence": "derived-from-data",
-      "Source": "test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md)",
+      "Source": "test on the released values (value range and cardiac pulsation)",
       "Quote": "T2 HbO range5-95 0.001637 -> mM 1.6 uM (in range), mM*cm 0.09 uM (3.3x below lower), mM*mm 0.009 uM, uM 0.0016 uM, M 1600 uM; cardiac p-p 0.000478 (SNR 22.7, clear peak) -> mM 0.48 uM (in range), mM*cm 0.027 uM (1.9x below). T3 n/a (no positions). T4 HbO/HbR std ratio 2.80 (typical 2-3), corr -0.35. T5 release script AuditoryNIRS_analysis.m sets no unit; NIRx convention mmol/l.",
       "Note": "Decision mM (medium): mM puts both the slow-wave range and the cardiac pulsation inside the physiological ranges; the next candidate (mM*cm) falls 2-3x below both; others >10x off. Margin <3x on cardiac and no test 3 -> medium. Candidates: M; mM; uM; mM*cm; mM*mm."
     },

@@ -1,122 +1,75 @@
 # Auditory Discomfort and Visual Sensitivity
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+Functional near-infrared spectroscopy (fNIRS) recordings from 9 participants who listened to comfortable and uncomfortable sounds, converted to BIDS-NIRS (BIDS 1.10, SNIRF) from a public OSF release. Please cite the original release and paper.
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.visres.2025.108655-blue)](https://doi.org/10.1016/j.visres.2025.108655)
+This is a derivative dataset: the release holds oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes, not measured light intensities, and does not say how they were computed. The released values are unchanged.
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-## Dataset type: derivative
-- dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables.
-## Original description (repository metadata, shortened)
+## Overview
 
-Stimuli, data, and code for the paper: Sarah M Haigh, Jasmine A Haggerty, &amp; Aimee Delgado (2025). Auditory Discomfort and Visual Sensitivity. Vision Research: Special Issue on Sensory Discomfort, 234, 108655. https://doi.org/10.1016/j.visres.2025.108655. See: [...]
-
-
-## Citation and contact
-
-Sarah M Haigh. "Auditory Discomfort and Visual Sensitivity". https://osf.io/s9eyv. This deposit is a signal-identical BIDS conversion of that release.
+- 9 participants, 9 SNIRF recordings (one per participant), no sessions.
+- 36 channels per recording: 18 HbO and 18 HbR.
+- Sampling rate 10.1725 Hz; 1.821 h in total.
+- 183 events.
 
 ## Source
 
-- Repository: osf (osf:s9eyv)
-- Dataset DOI: https://doi.org/10.17605/OSF.IO/S9EYV (from the release, dataset config)
-- URL: https://osf.io/s9eyv
-- Creators (repository metadata): Sarah M Haigh
-- Publication year: 2024
-- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/legalcode)
-- Associated paper: doi:10.1016/j.visres.2025.108655 (Auditory discomfort and visual sensitivity) [repository metadata (DOI in repository text)]
+- Record: https://osf.io/s9eyv
+- Dataset DOI: https://doi.org/10.17605/OSF.IO/S9EYV. OSF projects have no version numbers, so `SourceDatasets` gives the date the project was last modified (2026-08-14). The files were retrieved on 2026-11-03.
+- Creator: Sarah M Haigh
+- Licence stated by the source: CC0-1.0. This dataset is distributed under the same licence (see `LICENSE`).
+- Paper: Haigh, Haggerty and Delgado (2025), "Auditory discomfort and visual sensitivity", Vision Research 234, 108655, https://doi.org/10.1016/j.visres.2025.108655
 
+## What was converted
 
-## Licence and ethics status (2026-12-01)
+The fNIRS study (Study 2 of the release) was converted in full: for each of the 9 participants, the HbO table, the HbR table and the event table. The behavioural spreadsheet of Study 1, which had a separate group of participants, and the two MATLAB scripts stay at the source and are not included.
 
-- Licence recorded for this deposit: CC0-1.0 (matching the open licence declared by the source repository).
-- Ethics approvals recorded in dataset_description.json: Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057).
+## Task and events
 
+Participants listened to 1 kHz tones modulated at 2 Hz or 16 Hz. The 16 Hz sound is the more uncomfortable one. The task label is `auditorydiscomfort`.
 
-## At a glance
+`trial_type` keeps the two condition flags of the source event tables. Their meaning comes from the analysis script of the release:
 
-- 9 participant(s); 9 SNIRF recording(s); task(s): auditorydiscomfort; device (sidecar): NIRx NIRSport 2; sampling 10.1725 Hz (conversion is signal-identical; details in Conversion below).
+| trial_type | Meaning | Events |
+|---|---|---|
+| 10 | 2 Hz modulation (condition 1) | 72 |
+| 01 | 16 Hz modulation (condition 2) | 72 |
+| 11 | attention catch trial | 39 |
 
-## Contents of this copy
-
-- Recordings converted: 9 of 9 selected (table files in the release); subjects: 9; total duration: 1.821 h.
-- fNIRS recording files found by the census, by format: {'table': 18}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'m': 2, 'xlsx': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): auditorydiscomfort.
-- Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 162, 'NIRSCWHBR': 162}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
+Read `trial_type` as text, so that `01` keeps its zero. The source gives onsets only, so `duration` is n/a.
 
 ## Participants
 
-- participants.tsv lists the 9 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- The release holds NIRS recordings of 9 participants (Study 2; the analysis script lists N1A, N2A, N3A, N4A, N5A, N7A, N8A, N10A, N11A). Study 1 of the linked paper involved a separate behavioral cohort not included in this 9-participant fNIRS release.
+`participants.tsv` has only `participant_id`. The paper reports 9 participants with a mean age of 21 years (SD 1.9), 6 female and 3 male; the release does not give these values per participant. Labels follow the numbers in the source, which has no 06 or 09.
+
+## Ethics
+
+The paper states for this study: "Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057) and were in accordance with the Declaration of Helsinki."
+
+## Recording details
+
+| Item | Value | Basis |
+|---|---|---|
+| Device | NIRx NIRSport 2, recorded with Aurora | paper |
+| Sampling rate | 10.172526 Hz (10.1725 in the sidecars) | analysis script of the release |
+| Placement | two emitters and two detectors over each of TP7 and TP8 | paper |
+| Wavelengths | 760 and 850 nm | inferred from the device specification |
+| Haemoglobin unit | mM | inferred from the size of the released values |
+
+The wavelengths and the unit are inferences; neither the release nor the paper states them.
+
+## Known limits
+
+- The paper describes an 8-channel montage, but the released tables have 18 columns each. The analysis script averages columns 1 to 4 and 15 to 18. The release does not explain columns 5 to 14. All 18 were kept.
+- The release does not say which emitter and detector form each column. The source and detector names in `channels.tsv` (S1_D1 to S18_D18) are the column numbers, not optodes.
+- The release has no optode positions. `optodes.tsv` has n/a coordinates, and the SNIRF probe stores NaN. The positions named in the paper are in `derivatives/fnirs-montage/`.
 
 ## Conversion
 
-- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
-- per participant three headerless whitespace text files in github/NIRSdata: N<k>A_oxyhb.txt and N<k>A_deoxyhb.txt (time x 18 channels) and N<k>A_event.txt (column 1 = sample row, columns 2-3 = condition flags) form one recording. README.md: "Raw NIRS data that includes oxy and deoxyhaemodynamic responses and event information in separate text files for each participant". Events: the analysis script reads column 1 as a 1-based row index into the signal ("dataS{z,j}(oneTrig(i):..."), condition from columns 2-3 ("% 1 = 10  % 2 = 01  % 5 = 11 attention"); trial_type = the two flags ('10', '01', '11').
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- Notes from the readers: hemoglobin unit mM written as SNIRF dataUnit (derived from the data, not stated by the release (test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md))); values unchanged; one recording released as 3 files (oxy, deoxy + events); channels merged, time from the first file; probe wavelengths [760.0, 850.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11)); signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10.172526041666666 Hz (release script github/AuditoryNIRS_analysis.m line 9: "sample = 10.172526041666666;" used as the rate ("x = 0:1/sample:35;", "window = round(35*sample);", "Fs=sample/2; % sample rate")).
+Values were not filtered, resampled, cropped or rescaled. Each SNIRF file was read back and compared with its source tables: samples, time vector, channel list and events were equal.
 
-## Data provenance
+## File organization
 
-Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
-
-| Fact | Value | Source | Quote | Confidence |
-|---|---|---|---|---|
-| Wavelengths (nm) | 760, 850 | https://nirx.net/nirsport (NIRSport2 Technical Specifications, fetched 2026-11) | Illumination type LED / LED / LASER ... Source wavelengths (nm) 760/850 / 760/850 / 785/830 (columns: Single device / Multi-device mode / With Borealis) | device-spec |
-| Device | NIRx NIRSport2 (Aurora acquisition) | Vision Research 2025 234:108655 doi:10.1016/j.visres.2025.108655, PMC12249521 (NCBI efetch), Equipment and Data Analysis | An 8-channel NIRSport 2 near infrared spectroscopy system from NIRx sampling at 10.17Hz was used to measure the change in oxy- and deoxyhaemoglobin response ... Data were recorded using Aurora from NIRx. | paper |
-| Sampling frequency (Hz) | 10.172526041666666 | a release file (.m) line 9 | sample = 10.172526041666666; | stated |
-| Hemoglobin unit | mM | test on the released values (lane facts unit decision, Job fb-facts-units-1440; R6/facts/units/osf_s9eyv.md) | T2 HbO range5-95 0.001637 -> mM 1.6 uM (in range), mM*cm 0.09 uM (3.3x below lower), mM*mm 0.009 uM, uM 0.0016 uM, M 1600 uM; cardiac p-p 0.000478 (SNR 22.7, clear peak) -> mM 0.48 uM (in range), mM*cm 0.027 uM (1.9x below). T3 n/a (no positions). T4 HbO/HbR std ratio 2.80 (typical 2-3), corr -0.35. T5 release script AuditoryNIRS_analysis.m sets no unit; NIRx convention mmol/l. | derived-from-data |
-| Channel layout | 18 columns per file (paper: 8-channel montage, 2 emitters + 2 detectors per h... | PMC12249521 + data files | Two emitters and two detectors were placed over TP7 and TP8 in a grid. | stated |
-
-- Flag: Wavelengths (nm), Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
-- Wavelengths (nm): Paper: "An 8-channel NIRSport 2 ... from NIRx", recorded with Aurora, behavioural lab study (no MRI) -> LED single-device 760/850; laser 785/830 only with Borealis (MRI).
-- Sampling frequency (Hz): paper: "sampling at 10.17Hz"
-- Channel layout: 18 columns vs "8-channel" not explained in release or paper.
-
-## Known issues
-
-- There are no source/detector pairs in the release (indices are the channel numbers).
-- Paper/report check, placement.n_channels: the paper states 8 (doi:10.1016/j.visres.2025.108655, Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34); the deposited data show 18 (match note: the files hold 18 source-detector pairs). The data were kept as released (raw data are the reference).
-
-## Optode positions
-
-- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
-- Census position class: (e) none.
-
-## Events
-
-- 183 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-
-## Known gaps
-
-- no source/detector pairs in the release: source/detector indices are the channel numbers 1-18 (column order).
-- device and wavelengths not stated in the release (paper Haigh, Haggerty & Delgado 2025 Vision Research 234:108655 not retrieved).
-- event codes kept as the two flag columns ('10' = condition 1, '01' = condition 2, '11' = attention per the analysis script comments); flag columns 4-9 are all zero in the inspected file and not used.
-- task label 'auditorydiscomfort' from README 'Study 2 = NIRS responses to uncomfortable sounds'.
-
-## Source data, code and quality checks (version 1.0.1)
-
-- sourcedata/osf_s9eyv/: provenance and manifest files from the source release (spreadsheet and redundant raw text exports omitted; available at https://doi.org/10.17605/OSF.IO/S9EYV) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-- Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.visres.2025.108655
-
-## Paper and verification
-
-- Paper: Sarah M. Haigh (first author) (2025). Auditory discomfort and visual sensitivity. Vision Research. https://doi.org/10.1016/j.visres.2025.108655
-- Association with this dataset: confirmed (data statement: OSF s9eyv 'Auditory Discomfort and Visual Sensitivity': Study 2 = NIRS responses to uncomfortable sounds, raw NIRS text files per participant / [...]; N: nine participants (NIRS study) / deposit 9 sub-* folders, 9 recordings; task: 2 Hz vs 16 Hz amplitude-modulated tones (auditory discomfort) / deposit TaskName auditorydiscomfort; device: NIRx NIRSport 2, 8 channels, 10.17 Hz, over TP7/TP8 / deposit 18 pairs per file, 10.1725 Hz (atlas NIRx NIRSport 2); authors: Haigh S. M. et al. / deposit Authors: Sarah M Haigh).
-- Checked against this deposit at commit eb9e6d1cbd99 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- No copy of the paper in this deposit: the licence of the available copy (This file is available for text mining. It may also be used consistent with the ) does not allow redistribution; citation and short quotes only.
-- Agrees (2): device.sampling_rate_hz (10.17); participants.n (9).
-- Filled in from the paper (3): Manufacturer = NIRx in *_nirs.json (9 files) (doi:10.1016/j.visres.2025.108655, Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34); ManufacturersModelName = NIRSport 2 in *_nirs.json (9 files) (doi:10.1016/j.visres.2025.108655, Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Equipment and Data Analysis, paragraph 34); EthicsApprovals = Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at [...] in dataset_description.json (doi:10.1016/j.visres.2025.108655, Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): placement.anchors_10_20 (TP7, TP8); placement.regions (left auditory cortex, right auditory cortex); participants.age_mean (21); participants.age_sd (1.9); participants.age_unit (years); participants.population (adults).
-- Disagrees (1): placement.n_channels: deposit 18, paper 8. The data were kept; see Known issues.
-- Ethics (paper): "Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057)" (doi:10.1016/j.visres.2025.108655, Study of Haemodynamic Responses to an Uncomfortable Auditory Stimulus > Methods > Participants, paragraph 31); consent: "Participants gave their written consent to take part.".
-## SNIRF container notes
-- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
-- All 9 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+- `sub-<label>/nirs/`: recording (`_nirs.snirf`), sidecar (`_nirs.json`), events, channels, optodes and coordinate system.
+- `derivatives/neuralreport/`: automated signal-quality report (`report.html`, `summary.json`).
+- `derivatives/fnirs-montage/`: placements quoted from the paper.
+- `code/`: conversion code, quality checks (`code/qc/`), comparison with the paper (`code/paper_match/`) and a processing example (`code/processing/`).

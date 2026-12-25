@@ -13,6 +13,6 @@
  "size_gb": "0.04",
  "n_files": "31",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/s9eyv",
+ "local_path": "/path/to/project/fnirs500-20261103/data/osf/s9eyv",
  "title": "Auditory Discomfort and Visual Sensitivity"
 }

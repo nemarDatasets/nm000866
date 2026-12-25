@@ -7,7 +7,7 @@ Study 2 of Haigh, Haggerty & Delgado (2025) has 9 participants (N1A..N11A; N6 an
 
 ## Load-check reason: (b) real gap in the release
 - loadcheck: 9/9 `The data contains 0 wavelengths`. MNE `_snirf.py:190-198` requires at least 2 `probe/wavelengths` even for HbO/HbR (dataType 99999). The SNIRFs correctly hold none.
-- **NOT_STATED: probe wavelengths (nm) and device.** Where I looked: release `github/README.md` (no device or nm); `github/AuditoryNIRS_analysis.m` (rate, triggers and plotting only); `github/AuditoryNIRS_stimuli.m` (file list only); data files (headerless numbers); OSF description (census); the paper (doi 10.1016/j.visres.2025.108655). For the paper, a read-only web search found only the ScienceDirect abstract page and ResearchGate "Request PDF", so the full text was not readable. The paper may state device and wavelengths: re-check if its full text becomes available. No data-sheet values are proposed (open decision for Bruno).
+- **NOT_STATED: probe wavelengths (nm) and device.** Where I looked: release `github/README.md` (no device or nm); `github/AuditoryNIRS_analysis.m` (rate, triggers and plotting only); `github/AuditoryNIRS_stimuli.m` (file list only); data files (headerless numbers); OSF description (census); the paper (doi 10.1016/j.visres.2025.108655). For the paper, a read-only web search found only the ScienceDirect abstract page and ResearchGate "Request PDF", so the full text was not readable. The paper may state device and wavelengths: re-check if its full text becomes available. No data-sheet values are proposed (open decision for depositor).
 - **NOT_STATED: Hb unit** (n/a is correct).
 
 ## Findings

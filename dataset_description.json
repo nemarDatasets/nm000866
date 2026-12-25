@@ -25,13 +25,14 @@
   ],
   "SourceDatasets": [
     {
+      "URL": "https://osf.io/s9eyv",
       "DOI": "10.17605/OSF.IO/S9EYV",
-      "URL": "https://osf.io/s9eyv"
+      "Version": "2026-08-14"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.visres.2025.108655).",
   "EthicsApprovals": [
-    "Participants gave their written consent to take part. All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057)"
+    "All procedures were approved by the Institutional Review Board at the University of Nevada, Reno (#1333057) and were in accordance with the Declaration of Helsinki."
   ],
   "Funding": [
     "National Institute of Mental Health, R15MH122935",
@@ -39,5 +40,5 @@
     "National Institute of Mental Health, MH122935",
     "National Institutes of Health"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
