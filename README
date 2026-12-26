@@ -72,4 +72,4 @@ Values were not filtered, resampled, cropped or rescaled. Each SNIRF file was re
 - `sub-<label>/nirs/`: recording (`_nirs.snirf`), sidecar (`_nirs.json`), events, channels, optodes and coordinate system.
 - `derivatives/neuralreport/`: automated signal-quality report (`report.html`, `summary.json`).
 - `derivatives/fnirs-montage/`: placements quoted from the paper.
-- `code/`: conversion code, quality checks (`code/qc/`), comparison with the paper (`code/paper_match/`) and a processing example (`code/processing/`).
+- `code/`: conversion code, quality checks (`code/qc/`) and a processing example (`code/processing/`).
