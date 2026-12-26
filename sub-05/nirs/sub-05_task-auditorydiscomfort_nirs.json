@@ -2,8 +2,6 @@
   "TaskName": "auditorydiscomfort",
   "SamplingFrequency": 10.172526041666666,
   "NIRSChannelCount": 36,
-  "NIRSSourceOptodeCount": 18,
-  "NIRSDetectorOptodeCount": 18,
   "RecordingDuration": 759.792,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx",
