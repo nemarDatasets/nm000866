@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Discomfort and Visual Sensitivity",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 9 participants who listened to comfortable (2 Hz modulated) and uncomfortable (16 Hz modulated) 1 kHz tones, used to study the relationship between auditory discomfort and visual sensitivity. The dataset is a BIDS-NIRS (SNIRF) conversion of a public OSF release and contains oxygenated and deoxygenated haemoglobin concentration changes over 36 channels, plus event tables. Values are unchanged from the source release.",
-  "methods_description": "Recordings were made with a NIRx NIRSport 2 using Aurora, with emitters and detectors placed over TP7 and TP8, at a sampling rate of about 10.17 Hz. Participants listened to 1 kHz tones modulated at 2 Hz or 16 Hz, with attention catch trials. Released HbO and HbR tables were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 9 participants who listened to comfortable (2 Hz modulated) and uncomfortable (16 Hz modulated) 1 kHz tones, supporting research on the link between auditory discomfort and visual sensitivity. The dataset is a BIDS-NIRS (SNIRF) conversion of a public OSF release. It contains oxygenated and deoxygenated haemoglobin concentration changes (36 channels per recording) and event tables for the two conditions and attention catch trials.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport 2 using Aurora, with two emitters and two detectors over each of TP7 and TP8. The sampling rate was about 10.17 Hz. Participants listened to 1 kHz tones modulated at 2 Hz or 16 Hz, with attention catch trials. Released HbO and HbR values were converted to SNIRF unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,6 +16,11 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
       "term": "auditory discomfort"
     },
     {
@@ -25,12 +30,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "temporal cortex"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "auditory perception"
     }
   ],
   "related_identifiers": [
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f5d7bde563e0fe95d929615c3f0fb279beb30ca22e858f909af9162721dfb2bc"
+  "source_hash": "54b79883a151235cd9b2b9011515312a23cb4d3069ecf6d5a6218af4fcfd2577"
 }
