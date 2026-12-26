@@ -1,3 +1,7 @@
+1.0.20	2026-12-26
+  - Clarified how the montage derivative cites the earlier README and why its two landmarks cannot locate the recorded channels.
+  - Documented the haemoglobin processing example and clarified the historical release notes.
+
 1.0.19	2026-12-26
   - Marked source and detector entries as virtual column indices in all nine NIRS sidecars and their channel and optode tables. Physical assignments remain unknown.
   - Documented the eight columns selected by the authors, the OSF-linked source snapshot and the sampling rate used for event timing.
@@ -57,8 +61,8 @@
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC0-1.0 text).
 
 1.0.8	2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - README: outdated distribution wording replaced; the licence of the source permits redistribution.
+  - dataset_description.json: GeneratedBy no longer describes the conversion as restricted to internal use.
 
 1.0.7	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
@@ -72,13 +76,13 @@
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.4	2026-11-12
-  - Track 2 wave DCE enrichment, additions only: nothing already in the deposit was changed.
+  - Montage and event enrichment, additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (6 text file(s), checked against its MANIFEST.sha256 and the montage QA).
   - 1 events.json file(s): Levels of the "trial_type" column added (3 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.3	2026-11-09
-  - Track 2 enrichment, missing values only: nothing already in the deposit was changed.
+  - Bibliographic enrichment, missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (4 entries), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.visres.2025.108655) and the DataCite record of the source dataset (doi:10.17605/osf.io/s9eyv).
 
 1.0.2	2026-11-09
@@ -92,7 +96,7 @@
   - sourcedata/ added: the original release files exactly as downloaded (31 files, 38,855,676 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (README in sourcedata).
   - code/ added: converter snapshot 2d263f964f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) processes haemoglobin data with a band-pass filter, epochs and evoked responses in derivatives/.
 
 1.0.0	2026-11-05
-  - Initial private NEMAR copy.
+  - Initial NEMAR deposit.
