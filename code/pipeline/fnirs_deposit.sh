@@ -71,7 +71,7 @@ source $H/laneM_env.sh >/dev/null 2>&1
 laneM_setup_home
 export PATH="$HOME/bin:$HOME/bin/bun/bin:$PATH"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
-# the pod mounts only the project folder: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); project rbytes = group rbytes
+# the pod mounts only the project folder: group quota 219,902,325,555,200 B (login-node xattr of <ACCOUNT>, 2026-10-22); project rbytes = group rbytes
 quota_free(){ $PY -c "import os;g='/path/to/project';b=g+'/project'
 try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
 except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))

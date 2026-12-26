@@ -1,3 +1,6 @@
+1.0.21	2026-12-26
+  - Replaced an account name in a comment of code/pipeline/fnirs_deposit.sh with a placeholder. No recording changed.
+
 1.0.20	2026-12-26
   - Clarified how the montage derivative cites the earlier README and why its two landmarks cannot locate the recorded channels.
   - Documented the haemoglobin processing example and clarified the historical release notes.
