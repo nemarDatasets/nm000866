@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Auditory Discomfort and Visual Sensitivity",
-  "description": "This BIDS-NIRS derivative contains Study 2 fNIRS recordings from nine participants who listened to 1 kHz tones amplitude-modulated at 2 Hz or 16 Hz, the latter being the more uncomfortable sound. It provides oxygenated and deoxygenated haemoglobin concentration changes (18 columns each) converted to SNIRF from the authors' released text tables. The data accompany a study of auditory discomfort and visual sensitivity.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport 2 using Aurora, with two emitters and two detectors placed over TP7 and TP8. Participants listened to amplitude-modulated tones (2 Hz or 16 Hz) with attention catch trials. Released HbO/HbR tables were converted to SNIRF without filtering, resampling or rescaling, using virtual source and detector indices.",
+  "description": "A BIDS-NIRS derivative of Study 2 from an investigation of auditory discomfort and visual sensitivity. It contains fNIRS recordings from nine participants who listened to 1 kHz tones amplitude-modulated at 2 Hz or 16 Hz, with 18 HbO and 18 HbR channels per recording. The authors' released haemoglobin concentration tables were converted to SNIRF with event annotations.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport 2 using Aurora software, with emitters and detectors placed over TP7 and TP8, at about 10.17 Hz. Participants listened to 1 kHz tones modulated at 2 Hz or 16 Hz, with attention catch trials. The released HbO/HbR tables were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,9 +28,9 @@
       "term": "hemoglobin"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Auditory Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001307"
     }
   ],
   "related_identifiers": [
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5d6631d9faec91949f158716858cd90441a5abbac8d97e9944408ec04922c50c"
+  "source_hash": "d66f03809a1c7734776ea422207fdb6012146f114251552d23048d5188bedd55"
 }
