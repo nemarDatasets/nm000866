@@ -1,37 +1,37 @@
-name	type	source	detector	wavelength_nominal	units	status
-S1_D1 hbo	NIRSCWHBO	S1	D1	n/a	mM	good
-S1_D1 hbr	NIRSCWHBR	S1	D1	n/a	mM	good
-S2_D2 hbo	NIRSCWHBO	S2	D2	n/a	mM	good
-S2_D2 hbr	NIRSCWHBR	S2	D2	n/a	mM	good
-S3_D3 hbo	NIRSCWHBO	S3	D3	n/a	mM	good
-S3_D3 hbr	NIRSCWHBR	S3	D3	n/a	mM	good
-S4_D4 hbo	NIRSCWHBO	S4	D4	n/a	mM	good
-S4_D4 hbr	NIRSCWHBR	S4	D4	n/a	mM	good
-S5_D5 hbo	NIRSCWHBO	S5	D5	n/a	mM	good
-S5_D5 hbr	NIRSCWHBR	S5	D5	n/a	mM	good
-S6_D6 hbo	NIRSCWHBO	S6	D6	n/a	mM	good
-S6_D6 hbr	NIRSCWHBR	S6	D6	n/a	mM	good
-S7_D7 hbo	NIRSCWHBO	S7	D7	n/a	mM	good
-S7_D7 hbr	NIRSCWHBR	S7	D7	n/a	mM	good
-S8_D8 hbo	NIRSCWHBO	S8	D8	n/a	mM	good
-S8_D8 hbr	NIRSCWHBR	S8	D8	n/a	mM	good
-S9_D9 hbo	NIRSCWHBO	S9	D9	n/a	mM	good
-S9_D9 hbr	NIRSCWHBR	S9	D9	n/a	mM	good
-S10_D10 hbo	NIRSCWHBO	S10	D10	n/a	mM	good
-S10_D10 hbr	NIRSCWHBR	S10	D10	n/a	mM	good
-S11_D11 hbo	NIRSCWHBO	S11	D11	n/a	mM	good
-S11_D11 hbr	NIRSCWHBR	S11	D11	n/a	mM	good
-S12_D12 hbo	NIRSCWHBO	S12	D12	n/a	mM	good
-S12_D12 hbr	NIRSCWHBR	S12	D12	n/a	mM	good
-S13_D13 hbo	NIRSCWHBO	S13	D13	n/a	mM	good
-S13_D13 hbr	NIRSCWHBR	S13	D13	n/a	mM	good
-S14_D14 hbo	NIRSCWHBO	S14	D14	n/a	mM	good
-S14_D14 hbr	NIRSCWHBR	S14	D14	n/a	mM	good
-S15_D15 hbo	NIRSCWHBO	S15	D15	n/a	mM	good
-S15_D15 hbr	NIRSCWHBR	S15	D15	n/a	mM	good
-S16_D16 hbo	NIRSCWHBO	S16	D16	n/a	mM	good
-S16_D16 hbr	NIRSCWHBR	S16	D16	n/a	mM	good
-S17_D17 hbo	NIRSCWHBO	S17	D17	n/a	mM	good
-S17_D17 hbr	NIRSCWHBR	S17	D17	n/a	mM	good
-S18_D18 hbo	NIRSCWHBO	S18	D18	n/a	mM	good
-S18_D18 hbr	NIRSCWHBR	S18	D18	n/a	mM	good
+name	type	source	detector	wavelength_nominal	units	status	physical_source	physical_detector	description	table_column
+S1_D1 hbo	NIRSCWHBO	virtualS1	virtualD1	n/a	mM	good	n/a	n/a	Released column 1, virtual pair only	1
+S1_D1 hbr	NIRSCWHBR	virtualS1	virtualD1	n/a	mM	good	n/a	n/a	Released column 1, virtual pair only	1
+S2_D2 hbo	NIRSCWHBO	virtualS2	virtualD2	n/a	mM	good	n/a	n/a	Released column 2, virtual pair only	2
+S2_D2 hbr	NIRSCWHBR	virtualS2	virtualD2	n/a	mM	good	n/a	n/a	Released column 2, virtual pair only	2
+S3_D3 hbo	NIRSCWHBO	virtualS3	virtualD3	n/a	mM	good	n/a	n/a	Released column 3, virtual pair only	3
+S3_D3 hbr	NIRSCWHBR	virtualS3	virtualD3	n/a	mM	good	n/a	n/a	Released column 3, virtual pair only	3
+S4_D4 hbo	NIRSCWHBO	virtualS4	virtualD4	n/a	mM	good	n/a	n/a	Released column 4, virtual pair only	4
+S4_D4 hbr	NIRSCWHBR	virtualS4	virtualD4	n/a	mM	good	n/a	n/a	Released column 4, virtual pair only	4
+S5_D5 hbo	NIRSCWHBO	virtualS5	virtualD5	n/a	mM	good	n/a	n/a	Released column 5, virtual pair only	5
+S5_D5 hbr	NIRSCWHBR	virtualS5	virtualD5	n/a	mM	good	n/a	n/a	Released column 5, virtual pair only	5
+S6_D6 hbo	NIRSCWHBO	virtualS6	virtualD6	n/a	mM	good	n/a	n/a	Released column 6, virtual pair only	6
+S6_D6 hbr	NIRSCWHBR	virtualS6	virtualD6	n/a	mM	good	n/a	n/a	Released column 6, virtual pair only	6
+S7_D7 hbo	NIRSCWHBO	virtualS7	virtualD7	n/a	mM	good	n/a	n/a	Released column 7, virtual pair only	7
+S7_D7 hbr	NIRSCWHBR	virtualS7	virtualD7	n/a	mM	good	n/a	n/a	Released column 7, virtual pair only	7
+S8_D8 hbo	NIRSCWHBO	virtualS8	virtualD8	n/a	mM	good	n/a	n/a	Released column 8, virtual pair only	8
+S8_D8 hbr	NIRSCWHBR	virtualS8	virtualD8	n/a	mM	good	n/a	n/a	Released column 8, virtual pair only	8
+S9_D9 hbo	NIRSCWHBO	virtualS9	virtualD9	n/a	mM	good	n/a	n/a	Released column 9, virtual pair only	9
+S9_D9 hbr	NIRSCWHBR	virtualS9	virtualD9	n/a	mM	good	n/a	n/a	Released column 9, virtual pair only	9
+S10_D10 hbo	NIRSCWHBO	virtualS10	virtualD10	n/a	mM	good	n/a	n/a	Released column 10, virtual pair only	10
+S10_D10 hbr	NIRSCWHBR	virtualS10	virtualD10	n/a	mM	good	n/a	n/a	Released column 10, virtual pair only	10
+S11_D11 hbo	NIRSCWHBO	virtualS11	virtualD11	n/a	mM	good	n/a	n/a	Released column 11, virtual pair only	11
+S11_D11 hbr	NIRSCWHBR	virtualS11	virtualD11	n/a	mM	good	n/a	n/a	Released column 11, virtual pair only	11
+S12_D12 hbo	NIRSCWHBO	virtualS12	virtualD12	n/a	mM	good	n/a	n/a	Released column 12, virtual pair only	12
+S12_D12 hbr	NIRSCWHBR	virtualS12	virtualD12	n/a	mM	good	n/a	n/a	Released column 12, virtual pair only	12
+S13_D13 hbo	NIRSCWHBO	virtualS13	virtualD13	n/a	mM	good	n/a	n/a	Released column 13, virtual pair only	13
+S13_D13 hbr	NIRSCWHBR	virtualS13	virtualD13	n/a	mM	good	n/a	n/a	Released column 13, virtual pair only	13
+S14_D14 hbo	NIRSCWHBO	virtualS14	virtualD14	n/a	mM	good	n/a	n/a	Released column 14, virtual pair only	14
+S14_D14 hbr	NIRSCWHBR	virtualS14	virtualD14	n/a	mM	good	n/a	n/a	Released column 14, virtual pair only	14
+S15_D15 hbo	NIRSCWHBO	virtualS15	virtualD15	n/a	mM	good	n/a	n/a	Released column 15, virtual pair only	15
+S15_D15 hbr	NIRSCWHBR	virtualS15	virtualD15	n/a	mM	good	n/a	n/a	Released column 15, virtual pair only	15
+S16_D16 hbo	NIRSCWHBO	virtualS16	virtualD16	n/a	mM	good	n/a	n/a	Released column 16, virtual pair only	16
+S16_D16 hbr	NIRSCWHBR	virtualS16	virtualD16	n/a	mM	good	n/a	n/a	Released column 16, virtual pair only	16
+S17_D17 hbo	NIRSCWHBO	virtualS17	virtualD17	n/a	mM	good	n/a	n/a	Released column 17, virtual pair only	17
+S17_D17 hbr	NIRSCWHBR	virtualS17	virtualD17	n/a	mM	good	n/a	n/a	Released column 17, virtual pair only	17
+S18_D18 hbo	NIRSCWHBO	virtualS18	virtualD18	n/a	mM	good	n/a	n/a	Released column 18, virtual pair only	18
+S18_D18 hbr	NIRSCWHBR	virtualS18	virtualD18	n/a	mM	good	n/a	n/a	Released column 18, virtual pair only	18

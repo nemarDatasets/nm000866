@@ -1,0 +1,20 @@
+{
+  "table_column": {
+    "Description": "One-based column shared by the released HbO and HbR tables. This is a signal index only."
+  },
+  "physical_source": {
+    "Description": "Hardware emitter identity, unknown for every column."
+  },
+  "physical_detector": {
+    "Description": "Hardware detector identity, unknown for every column."
+  },
+  "source": {
+    "Description": "Virtual source label linked to the SNIRF sourceIndex."
+  },
+  "detector": {
+    "Description": "Virtual detector label linked to the SNIRF detectorIndex."
+  },
+  "name": {
+    "Description": "SNIRF channel label derived from the two virtual indices and haemoglobin species."
+  }
+}

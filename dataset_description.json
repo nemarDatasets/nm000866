@@ -14,13 +14,13 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: signal tables."
+      "Description": "The authors released HbO and HbR concentration changes as text tables. Their conversion from light intensities is undocumented."
     },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "2d263f964f",
       "CodeURL": "https://github.com/nemarDatasets/nm000866/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the released columns to SNIRF. Each column has a virtual source and detector index because the physical pairing is unknown."
     }
   ],
   "SourceDatasets": [
@@ -40,5 +40,5 @@
     "National Institute of Mental Health, MH122935",
     "National Institutes of Health"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }

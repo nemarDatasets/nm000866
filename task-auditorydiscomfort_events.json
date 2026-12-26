@@ -8,7 +8,7 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Two condition flags from columns 2 and 3 of the source event table, concatenated as text.",
     "Levels": {
       "01": "1 kHz tone, fast 16 Hz modulation (trigger 2, condition 2)",
       "10": "1 kHz tone, slow 2 Hz modulation (trigger 1, condition 1)",
@@ -16,6 +16,6 @@
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Unit marker assigned during conversion to SNIRF."
   }
 }

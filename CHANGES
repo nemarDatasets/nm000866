@@ -1,3 +1,8 @@
+1.0.19	2026-12-26
+  - Marked source and detector entries as virtual column indices in all nine NIRS sidecars and their channel and optode tables. Physical assignments remain unknown.
+  - Documented the eight columns selected by the authors, the OSF-linked source snapshot and the sampling rate used for event timing.
+  - Clarified participant and event fields and corrected the conversion and QC notes. Regenerated NeuralReport. Recordings and event tables are unchanged.
+
 1.0.18	2026-12-25
   - EthicsApprovals now quotes the full approval sentence of the paper; the earlier quote stopped before its end.
   - SourceDatasets now gives a version: the date the OSF project was last modified.

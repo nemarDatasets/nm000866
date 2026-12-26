@@ -7,12 +7,12 @@
 - hbr: OK in 9 recordings; declared units channels.tsv {"mM": 162}, SNIRF {"mM": 162}; median channel SD 0.000429296
 - Sampling: sidecar SamplingFrequency {"10.1725": 9}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 9}.
 - Events: 183 events in 9 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
-- Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
+- The converter inferred mM from signal magnitudes. The source does not specify a concentration unit.
 
 ## Channels (channels.json, recordings.tsv)
 
 - Channels per recording: {"36": 9}; subjects 9; recordings per subject {"1": 9}.
-- Sources used {"18": 9}, detectors used {"18": 9}, S-D pairs {"18": 9}, wavelengths {"760,850": 9}.
+- Each file uses 18 virtual pairs. The converter assumed wavelengths of 760 and 850 nm. Hardware pairing and short-channel status are unknown.
 - Channel types: {"hbo": 162, "hbr": 162}; short channels (pairs per recording): {"0": 9} ({"3D distance < 15 mm": 9}).
 - Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
 - Signal: {"n_channels_total": 324, "pct_channels_flat_gt50": 0.0, "pct_channels_nan_gt50": 0.0, "pct_channels_saturated_gt5": 0.0, "sci_median_of_recordings": null, "cardiac_frac_median_of_recordings": 0.101545}.

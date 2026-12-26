@@ -1,0 +1,14 @@
+{
+  "table_column": {
+    "Description": "One-based column shared by the released HbO and HbR tables. This is a signal index only."
+  },
+  "index_kind": {
+    "Description": "A virtual index represents a column in the SNIRF container."
+  },
+  "physical_optode": {
+    "Description": "Hardware optode identity, unknown throughout."
+  },
+  "name": {
+    "Description": "Virtual label referenced by channels.tsv."
+  }
+}

@@ -549,7 +549,7 @@
       "confidence": "derived-from-data"
     },
     "layout": {
-      "value": "18 columns per file (paper: 8-channel montage, 2 emitters + 2 detectors per hemisphere over TP7/TP8); column->pair map not stated",
+      "value": "18 columns per file (paper: 8-channel montage, grid over TP7 and TP8); column->pair map not stated",
       "confidence": "stated"
     }
   }
