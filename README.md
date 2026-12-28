@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000866-blue)](https://doi.org/10.82901/nemar.nm000866)
+
 # Auditory Discomfort and Visual Sensitivity: fNIRS recordings during amplitude-modulated tone listening
 
 This BIDS-NIRS derivative contains Study 2 fNIRS recordings from nine participants who listened to amplitude-modulated tones. The authors released oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes. The release does not document the conversion from light intensity to concentration.
